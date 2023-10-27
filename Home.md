@@ -13,3 +13,10 @@ Pathfinding
 - https://www.gdcvault.com/play/1014514/AI-Navigation-It-s-Not
 - https://en.wikipedia.org/wiki/Floyd–Warshall_algorithm
 - https://en.wikipedia.org/wiki/Boids
+
+
+Planning - A* Search
+- Same system used by Al for "danger pathing"
+- Supports different radi and ranges
+- Funnel algorithm to find shortest path
+- Units only remember next two steps in the path
