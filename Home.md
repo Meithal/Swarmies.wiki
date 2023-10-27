@@ -4,3 +4,12 @@ Marionette
 ---
 
 https://www.youtube.com/watch?v=i1jaFPi6xcc&list=PLJ3PVVGuIQM5i6zzyQYHapZoRrJq_NgF7
+
+Pathfinding
+---
+"Swarm pathfinding"
+
+- https://www.youtube.com/watch?v=ALL7AQ1MRas
+- https://www.gdcvault.com/play/1014514/AI-Navigation-It-s-Not
+- https://en.wikipedia.org/wiki/Floyd–Warshall_algorithm
+- https://en.wikipedia.org/wiki/Boids
