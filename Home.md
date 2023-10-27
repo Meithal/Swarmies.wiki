@@ -20,3 +20,6 @@ Planning - A* Search
 - Supports different radi and ranges
 - Funnel algorithm to find shortest path
 - Units only remember next two steps in the path
+
+
+- https://www.jdxdev.com/blog/2021/03/19/boids-for-rts/
