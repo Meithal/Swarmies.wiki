@@ -13,6 +13,7 @@ Pathfinding
 - https://www.gdcvault.com/play/1014514/AI-Navigation-It-s-Not
 - https://en.wikipedia.org/wiki/Floyd–Warshall_algorithm
 - https://en.wikipedia.org/wiki/Boids
+- http://digestingduck.blogspot.com/2010/03/simple-stupid-funnel-algorithm.html
 
 
 Planning - A* Search
@@ -24,6 +25,7 @@ Planning - A* Search
 
 - https://www.jdxdev.com/blog/2021/03/19/boids-for-rts/
 - https://qiao.github.io/PathFinding.js/visual/
+- https://en.wikipedia.org/wiki/Delaunay_triangulation
 
 Unity interface
 ---
