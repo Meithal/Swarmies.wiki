@@ -23,3 +23,8 @@ Planning - A* Search
 
 
 - https://www.jdxdev.com/blog/2021/03/19/boids-for-rts/
+
+Unity interface
+---
+- https://docs.unity3d.com/Manual/NativePlugins.html
+- https://docs.unity3d.com/Manual/NativePluginInterface.html
