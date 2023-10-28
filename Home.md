@@ -14,7 +14,7 @@ Pathfinding
 - https://en.wikipedia.org/wiki/Floyd–Warshall_algorithm
 - https://en.wikipedia.org/wiki/Boids
 - http://digestingduck.blogspot.com/2010/03/simple-stupid-funnel-algorithm.html
-
+- https://pdf.sciencedirectassets.com/271512/1-s2.0-S0925772100X00673/1-s2.0-0925772194900108/main.pdf
 
 Planning - A* Search
 - Same system used by Al for "danger pathing"
