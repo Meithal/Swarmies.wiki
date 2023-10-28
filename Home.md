@@ -23,6 +23,7 @@ Planning - A* Search
 
 
 - https://www.jdxdev.com/blog/2021/03/19/boids-for-rts/
+- https://qiao.github.io/PathFinding.js/visual/
 
 Unity interface
 ---
