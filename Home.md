@@ -31,3 +31,7 @@ Unity interface
 ---
 - https://docs.unity3d.com/Manual/NativePlugins.html
 - https://docs.unity3d.com/Manual/NativePluginInterface.html
+
+C++
+---
+- https://www.scs.stanford.edu/~dm/blog/ David Mazieres blog
