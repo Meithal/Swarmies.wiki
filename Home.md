@@ -35,3 +35,7 @@ Unity interface
 C++
 ---
 - https://www.scs.stanford.edu/~dm/blog/ David Mazieres blog
+
+CI
+---
+- https://circleci.com/blog/cicd-for-unity-projects/
