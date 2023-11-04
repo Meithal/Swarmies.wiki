@@ -46,3 +46,6 @@ Apprendre :
 - https://www.openglprojects.in/2013/03/learn-simple-3d-cubes-rotation-opengl.html#gsc.tab=0
 - https://learnopengl.com
 - https://open.gl
+
+Reference:
+- https://www.khronos.org/opengl/wiki
