@@ -49,3 +49,4 @@ Apprendre :
 
 Reference:
 - https://www.khronos.org/opengl/wiki
+- https://registry.khronos.org/OpenGL/specs/gl/glspec33.core.pdf
