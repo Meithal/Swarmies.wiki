@@ -1,5 +1,10 @@
 Welcome to the Swarmies wiki!
 
+Math matrices
+---
+
+https://web.ma.utexas.edu/users/ysulyma/matrix/ essai transfos
+
 Marionette
 ---
 
