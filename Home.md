@@ -8,7 +8,8 @@ https://web.ma.utexas.edu/users/ysulyma/matrix/ essai transfos
 Marionette
 ---
 
-https://www.youtube.com/watch?v=i1jaFPi6xcc&list=PLJ3PVVGuIQM5i6zzyQYHapZoRrJq_NgF7
+- https://www.youtube.com/watch?v=3J-XN38EnhQ&list=PLE211C8C41F1AFBAB Humane rigging 
+- https://www.youtube.com/watch?v=i1jaFPi6xcc&list=PLJ3PVVGuIQM5i6zzyQYHapZoRrJq_NgF7 Advanced rigging
 
 Pathfinding
 ---
